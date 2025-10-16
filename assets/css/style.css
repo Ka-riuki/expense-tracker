@@ -1,0 +1,11 @@
+/* assets/css/style.css */
+body {
+  background: #f7f9fc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar-brand { font-weight: 600; }
+.card { border-radius: 10px; }
+.table td, .table th { vertical-align: middle; }
+footer { text-align: center; padding: 1rem 0; color:#6c757d; }
+.form-error { color: #dc3545; font-size: .9rem; }
+.small-muted { font-size: .85rem; color: #6c757d; }
